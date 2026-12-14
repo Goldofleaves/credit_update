@@ -17,8 +17,8 @@ SMODS.Blind {
         return card.area == G.jokers
     end,
     
-    ppu_artist = {"GoldenLeaf"},
-    ppu_coder = {"GoldenLeaf"},
+    ppu_artist = {"NakuAutumn"},
+    ppu_coder = {"NakuAutumn"},
     ppu_team = {"Team Name"},
     in_pool = function(self, blind)
         return G.GAME.tnamestickers
@@ -56,8 +56,8 @@ SMODS.Blind {
     end,
     boss_colour = HEX("0049ff"),
     
-    ppu_artist = {"GoldenLeaf"},
-    ppu_coder = {"GoldenLeaf"},
+    ppu_artist = {"NakuAutumn"},
+    ppu_coder = {"NakuAutumn"},
     ppu_team = {"Team Name"}
 }
 
@@ -87,7 +87,7 @@ SMODS.Blind {
     end,
     boss_colour = HEX("b7a2fd"),
     
-    ppu_artist = {"GoldenLeaf"},
-    ppu_coder = {"GoldenLeaf"},
+    ppu_artist = {"NakuAutumn"},
+    ppu_coder = {"NakuAutumn"},
     ppu_team = {"Team Name"}
 }
