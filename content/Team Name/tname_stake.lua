@@ -25,7 +25,7 @@ SMODS.Stake{
         G.GAME.tnamestickers = true
     end,
     
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 		idea = { "Corobo" },
 	ppu_coder = { "Revo" },
 	ppu_team = { "Team Name" },
@@ -52,7 +52,7 @@ SMODS.Stake{
         G.GAME.modifiers.YOU_LOSE = true
     end,
     
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 		idea = { "Corobo" },
 	ppu_coder = { "Revo" },
 	ppu_team = { "Team Name" },
