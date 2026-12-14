@@ -113,7 +113,7 @@ SMODS.Sound {
     end
     end,
     hpot_title = "Nursery Theme",
-    hpot_artist = "GoldenLeaf",
+    hpot_artist = "NakuAutumn",
     hpot_purpose = {
         "Music that plays in",
         "the Nursery"
