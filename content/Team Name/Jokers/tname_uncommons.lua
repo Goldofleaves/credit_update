@@ -41,7 +41,7 @@ SMODS.Joker({
 		return false
 	end,
     
-    ppu_artist = {"GoldenLeaf"},
+    ppu_artist = {"NakuAutumn"},
     ppu_coder = {"Revo"},
     ppu_team = {"Team Name"}
 })
@@ -105,8 +105,8 @@ SMODS.Joker({
 		end
 	end,
     
-    ppu_artist = {"GoldenLeaf"},
-    ppu_coder = {"GoldenLeaf"},
+    ppu_artist = {"NakuAutumn"},
+    ppu_coder = {"NakuAutumn"},
     ppu_team = {"Team Name"}
 })
 -- fixed this btw
@@ -207,7 +207,7 @@ SMODS.Joker({
 		end
 	end,
     
-    ppu_artist = {"GoldenLeaf"},
+    ppu_artist = {"NakuAutumn"},
     ppu_coder = {"Revo"},
     ppu_team = {"Team Name"}
 })
@@ -260,8 +260,8 @@ SMODS.Joker({
 		end
 	end,
     
-    ppu_artist = {"GoldenLeaf"},
-    ppu_coder = {"GoldenLeaf"},
+    ppu_artist = {"NakuAutumn"},
+    ppu_coder = {"NakuAutumn"},
     ppu_team = {"Team Name"}
 })
 -- i havent tested this HELP
@@ -318,8 +318,8 @@ SMODS.Joker({
 		end
 	end,
     
-    ppu_artist = {"GoldenLeaf"},
-    ppu_coder = {"GoldenLeaf"},
+    ppu_artist = {"NakuAutumn"},
+    ppu_coder = {"NakuAutumn"},
     ppu_team = {"Team Name"}
 })
 
@@ -354,7 +354,7 @@ SMODS.Joker({
 		end
 	end,
     
-    ppu_artist = {"GoldenLeaf"},
-    ppu_coder = {"GoldenLeaf"},
+    ppu_artist = {"NakuAutumn"},
+    ppu_coder = {"NakuAutumn"},
     ppu_team = {"Team Name"}
 })
