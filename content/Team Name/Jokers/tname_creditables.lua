@@ -44,7 +44,7 @@ SMODS.Joker:take_ownership("j_joker", {
 	end,
 	
 	ppu_artist = { "Mortis Ghost" },
-	ppu_coder = { "GoldenLeaf" },
+	ppu_coder = { "NakuAutumn" },
 	ppu_team = { "Team Name" },
 }, false)
 
@@ -81,8 +81,8 @@ SMODS.Joker({
 		end
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
-	ppu_coder = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
+	ppu_coder = { "NakuAutumn" },
 	ppu_team = { "Team Name" },
 })
 
@@ -118,8 +118,8 @@ SMODS.Joker({
 		end
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
-	ppu_coder = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
+	ppu_coder = { "NakuAutumn" },
 	ppu_team = { "Team Name" },
 })
 
@@ -158,8 +158,8 @@ SMODS.Joker({
 	cost = 0,
 	credits = 600,
 	
-	ppu_artist = { "GoldenLeaf" },
-	ppu_coder = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
+	ppu_coder = { "NakuAutumn" },
 	ppu_team = { "Team Name" },
 })
 
@@ -199,8 +199,8 @@ SMODS.Joker({
 		end
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
-	ppu_coder = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
+	ppu_coder = { "NakuAutumn" },
 	ppu_team = { "Team Name" },
 })
 
@@ -234,8 +234,8 @@ SMODS.Joker({
 		end
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
-	ppu_coder = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
+	ppu_coder = { "NakuAutumn" },
 	ppu_team = { "Team Name" },
 })
 
@@ -286,8 +286,8 @@ SMODS.Joker({
 		end
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
-	ppu_coder = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
+	ppu_coder = { "NakuAutumn" },
 	ppu_team = { "Team Name" },
 })
 
@@ -313,6 +313,6 @@ SMODS.Joker({
 	end,
 	
 	ppu_artist = { "Mortis Ghost" },
-	ppu_coder = { "GoldenLeaf" },
+	ppu_coder = { "NakuAutumn" },
 	ppu_team = { "Team Name" },
 })
