@@ -1363,7 +1363,7 @@ return {                     --5572번 라인부터 이어서 작업할 것 -네
                     { 
                         "매 라운드마다 {C:attention}수신인{}이 변경됩니다",
                         "{C:inactive}(현재 수신인: {C:attention}#1#{C:inactive})" },
-                    { "GoldenLeaf 효과:",
+                    { "NakuAutumn 효과:",
                         "패를 내면 {C:purple}+c.#2#{}를 획득합니다"
                     },
                 },
@@ -1374,7 +1374,7 @@ return {                     --5572번 라인부터 이어서 작업할 것 -네
                     { 
                         "매 라운드마다 {C:attention}수신인{}이 변경됩니다",
                         "{C:inactive}(현재 수신인: {C:attention}#1#{C:inactive})" },
-                    { "GoldenLeaf 효과:",
+                    { "NakuAutumn 효과:",
                         "패를 내면 {C:purple}+e.#2#{}를 획득합니다"
                     },
                 },
@@ -6193,7 +6193,7 @@ return {                     --5572번 라인부터 이어서 작업할 것 -네
                         pos = { x = 1, y = 0 },
                     },
                     {
-                        name = "GoldenLeaf",
+                        name = "NakuAutumn",
                         text = {
                             {
                                 "Majority of the {C:attention}art",
@@ -6209,8 +6209,6 @@ return {                     --5572번 라인부터 이어서 작업할 것 -네
                             {
                                 'Also worked on:',
                                 '{C:attention,E:1}Medium',
-                                '{C:green,E:1}Tonsmith',
-                                '{C:hpot_pink,E:1}Fool\'s Gambit',
                             },
                             {
                                 "My Message:",
