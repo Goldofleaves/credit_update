@@ -16,8 +16,8 @@ SMODS.Consumable({
 		x = 0,
 		y = 0
 	},
-ppu_artist = { "GoldenLeaf" },
-ppu_coder = { "GoldenLeaf" },
+ppu_artist = { "NakuAutumn" },
+ppu_coder = { "NakuAutumn" },
 ppu_team = { "Team Name" },
 	config = {
 		extra = {
@@ -65,8 +65,8 @@ SMODS.Consumable({
 		x = 1,
 		y = 0
 	},
-ppu_artist = { "GoldenLeaf" },
-ppu_coder = { "GoldenLeaf" },
+ppu_artist = { "NakuAutumn" },
+ppu_coder = { "NakuAutumn" },
 ppu_team = { "Team Name" },
 	config = {
 		extra = {
@@ -131,8 +131,8 @@ SMODS.Consumable({
 		x = 2,
 		y = 0
 	},
-ppu_artist = { "GoldenLeaf" },
-ppu_coder = { "GoldenLeaf" },
+ppu_artist = { "NakuAutumn" },
+ppu_coder = { "NakuAutumn" },
 ppu_team = { "Team Name" },
 	config = {
 		extra = {
@@ -183,8 +183,8 @@ SMODS.Consumable({
 		x = 3,
 		y = 0
 	},
-ppu_artist = { "GoldenLeaf" },
-ppu_coder = { "GoldenLeaf" },
+ppu_artist = { "NakuAutumn" },
+ppu_coder = { "NakuAutumn" },
 ppu_team = { "Team Name" },
 	config = {
 		extra = {
@@ -220,8 +220,8 @@ SMODS.Consumable({
 		x = 0,
 		y = 1
 	},
-ppu_artist = { "GoldenLeaf" },
-ppu_coder = { "GoldenLeaf" },
+ppu_artist = { "NakuAutumn" },
+ppu_coder = { "NakuAutumn" },
 ppu_team = { "Team Name" },
 	config = {
 		extra = {
@@ -264,8 +264,8 @@ SMODS.Consumable({
 		x = 1,
 		y = 1
 	},
-ppu_artist = { "GoldenLeaf" },
-ppu_coder = { "GoldenLeaf" },
+ppu_artist = { "NakuAutumn" },
+ppu_coder = { "NakuAutumn" },
 ppu_team = { "Team Name" },
 	config = {
 		extra = {
@@ -302,8 +302,8 @@ SMODS.Consumable({
 		x = 2,
 		y = 1
 	},
-ppu_artist = { "GoldenLeaf" },
-ppu_coder = { "GoldenLeaf" },
+ppu_artist = { "NakuAutumn" },
+ppu_coder = { "NakuAutumn" },
 ppu_team = { "Team Name" },
 	config = {
 		extra = {
@@ -382,8 +382,8 @@ SMODS.Consumable({
 			key = key
 		}
 	end,
-ppu_artist = { "GoldenLeaf" },
-ppu_coder = { "GoldenLeaf" },
+ppu_artist = { "NakuAutumn" },
+ppu_coder = { "NakuAutumn" },
 ppu_team = { "Team Name" },
 	in_pool = function (self, args)
 		if G.jokers then
