@@ -14,7 +14,7 @@ SMODS.Booster({
 		})
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 	ppu_coder = { "Revo" },
 	ppu_team = { "Team Name" },
 })
@@ -35,7 +35,7 @@ SMODS.Booster({
 		})
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 	ppu_coder = { "Revo" },
 	ppu_team = { "Team Name" },
 })
@@ -56,8 +56,8 @@ SMODS.Booster({
 		})
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
-		idea = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
+		idea = { "NakuAutumn" },
 	ppu_coder = { "Revo" },
 	ppu_team = { "Team Name" },
 })
@@ -78,7 +78,7 @@ SMODS.Booster({
 		})
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 	ppu_coder = { "Revo" },
 	ppu_team = { "Team Name" },
 })
@@ -100,7 +100,7 @@ SMODS.Booster({
 			})
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 		idea = { "Revo" },
 	ppu_coder = { "Revo" },
 	ppu_team = { "Team Name" },
@@ -124,7 +124,7 @@ SMODS.Booster({
 		})
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 	ppu_coder = { "Revo" },
 	ppu_team = { "Team Name" },
 })
@@ -145,7 +145,7 @@ SMODS.Booster({
 		})
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 	ppu_coder = { "Revo" },
 	ppu_team = { "Team Name" }
 })
@@ -166,7 +166,7 @@ SMODS.Booster({
 		})
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 	ppu_coder = { "Revo" },
 	ppu_team = { "Team Name" },
 })
@@ -187,7 +187,7 @@ SMODS.Booster({
 		})
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 	ppu_coder = { "Revo" },
 	ppu_team = { "Team Name" },
 })
@@ -210,7 +210,7 @@ SMODS.Booster({
 			})
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 	ppu_coder = { "Revo" },
 	ppu_team = { "Team Name" },
 })
@@ -236,7 +236,7 @@ SMODS.Booster({
 		}
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 	ppu_coder = { "Violet" }, -- <- this is the one to blame for the awful code
 	ppu_team = { "Team Name" },
 })
@@ -260,7 +260,7 @@ SMODS.Booster({
 		}
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 	ppu_coder = { "Violet" }, -- <- this is the one to blame for the awful code
 	ppu_team = { "Team Name" },
 })
@@ -285,7 +285,7 @@ SMODS.Booster({
 		}
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 	ppu_coder = { "Violet" }, -- <- this is the one to blame for the awful code
 	ppu_team = { "Team Name" },
 })
@@ -311,7 +311,7 @@ SMODS.Booster({
 		}
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 	ppu_coder = { "Violet" }, -- <- this is the one to blame for the awful code
 	ppu_team = { "Team Name" },
 })
@@ -336,7 +336,7 @@ SMODS.Booster({
 		}
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 	ppu_coder = { "Violet" }, -- <- this is the one to blame for the awful code
 	ppu_team = { "Team Name" },
 })
