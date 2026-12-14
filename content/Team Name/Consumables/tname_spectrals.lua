@@ -77,8 +77,8 @@ SMODS.Consumable {
         end
     end,
 
-    ppu_artist = { 'GoldenLeaf' },
-    ppu_coder = { 'Goldenleaf' },
+    ppu_artist = { 'NakuAutumn' },
+    ppu_coder = { 'NakuAutumn' },
     ppu_team = { 'Team Name' }
 
 }
