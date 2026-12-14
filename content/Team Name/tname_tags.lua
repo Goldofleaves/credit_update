@@ -58,8 +58,8 @@ SMODS.Tag({
 		end
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
-		idea = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
+		idea = { "NakuAutumn" },
 	ppu_coder = { "Jogla" },
 	ppu_team = { "Team Name" },
 })
@@ -97,8 +97,8 @@ SMODS.Tag({
 		end
 	end,
 	
-	ppu_artist = { "GoldenLeaf" },
-		idea = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
+		idea = { "NakuAutumn" },
 	ppu_coder = { "Jogla" },
 	ppu_team = { "Team Name" },
 })
@@ -131,8 +131,8 @@ SMODS.Tag({
 		end
 	end,
 	
-	ppu_artist = { "GoldeLeaf" },
-		idea = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
+		idea = { "NakuAutumn" },
 	ppu_coder = { "Revo" },
 	ppu_team = { "Team Name" },
 })
@@ -166,7 +166,7 @@ SMODS.Tag {
 		end
 	end,
 	
-	ppu_artist = { "GoldeLeaf" },
+	ppu_artist = { "NakuAutumn" },
 		idea = { "Revo" },
 	ppu_coder = { "Revo" },
 	ppu_team = { "Team Name" },
