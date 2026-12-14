@@ -34,7 +34,7 @@ Hot Potato is a Balatro Mod Developer Event where teams were created and given a
 ### Team Name - Week 4
 - Corobo
 - Revo
-- GoldenLeaf
+- NakuAutumn
 - GhostSalt
 - Jogla
 - Violet
