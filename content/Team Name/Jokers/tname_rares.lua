@@ -1,5 +1,5 @@
 local function getcurrentperson(num)
-	local array = { "Corobo", "GhostSalt", "GoldenLeaf", "Jogla", "Revo", "Violet" }
+	local array = { "Corobo", "GhostSalt", "NakuAutumn", "Jogla", "Revo", "Violet" }
 	num = num or 1
 	return array[num]
 end
@@ -28,10 +28,10 @@ local tname_postcard_funcs = {
             return { xmult = fuck.GhostSalt[1] }
         end
     end,
-    GoldenLeaf = function(self, card, context)
+    NakuAutumn = function(self, card, context)
         local fuck = card.ability.extra.functions
         if context.joker_main then
-            HPTN.ease_credits(fuck.GoldenLeaf[1], false)
+            HPTN.ease_credits(fuck.NakuAutumn[1], false)
             return { message = localize("k_hotpot_added") }
         end
     end,
@@ -118,7 +118,7 @@ SMODS.Joker {
 			functions = { -- values for your stuff, like card.ability.extra[whatever]
 				Corobo = { a = 1, b = 0.1, pats = 0, pat_increment_1 = 1, pat_increment_2 = 0.1, pat_reward = 0 },
 				GhostSalt = { 1.5 },
-				GoldenLeaf = { 20 },
+				NakuAutumn = { 20 },
 				Jogla = { 2 },
 				Revo = { rep = 2 },
 				Violet = { 1 },
@@ -135,7 +135,7 @@ SMODS.Joker {
 		key = (self.key .. "_" .. G.GAME.current_team_name_member..fucking)
 		vars = {
 			getcurrentperson((G.GAME.current_team_name_member or 1)),
-			card.ability.extra.functions.GoldenLeaf[1],
+			card.ability.extra.functions.NakuAutumn[1],
 			card.ability.extra.functions["Jogla"][1],
 			card.ability.extra.functions.Corobo.a,
 			card.ability.extra.functions.Corobo.b,
@@ -161,7 +161,7 @@ SMODS.Joker {
     end,
 	
 	ppu_artist = { 'GhostSalt' },
-	ppu_coder = { "Goldenleaf" },
+	ppu_coder = { "NakuAutumn" },
 	ppu_team = { 'Team Name' }
 }
 
@@ -201,8 +201,8 @@ SMODS.Joker({
 		end
 	end,
     
-    ppu_artist = {"GoldenLeaf"},
-    ppu_coder = {"GoldenLeaf"},
+    ppu_artist = {"NakuAutumn"},
+    ppu_coder = {"NakuAutumn"},
     ppu_team = {"Team Name"}
 })
 -- this is really stupid
@@ -260,8 +260,8 @@ SMODS.Joker({
 		end
 	end,
     
-    ppu_artist = {"GoldenLeaf"},
-    ppu_coder = {"GoldenLeaf"},
+    ppu_artist = {"NakuAutumn"},
+    ppu_coder = {"NakuAutumn"},
     ppu_team = {"Team Name"}
 })
 
@@ -303,7 +303,7 @@ SMODS.Joker({
 		end
 	end,
     
-    ppu_artist = {"GoldenLeaf"},
-    ppu_coder = {"GoldenLeaf"},
+    ppu_artist = {"NakuAutumn"},
+    ppu_coder = {"NakuAutumn"},
     ppu_team = {"Team Name"}
 })
