@@ -1364,7 +1364,7 @@ return {
                     { "This Joker changes its",
                         "{C:attention}recipient{} every round...",
                         "{C:inactive}(Current recipient: {C:attention}#1#{C:inactive})" },
-                    { "GoldenLeaf Ability:",
+                    { "NakuAutumn Ability:",
                         "{C:purple}+c.#2#{} when hand played"
                     },
                 },
@@ -1375,7 +1375,7 @@ return {
                     { "This Joker changes its",
                         "{C:attention}recipient{} every round...",
                         "{C:inactive}(Current recipient: {C:attention}#1#{C:inactive})" },
-                    { "GoldenLeaf Ability:",
+                    { "NakuAutumn Ability:",
                         "{C:attention}+e.#2#{} when hand played"
                     },
                 },
@@ -6062,7 +6062,7 @@ return {
                         pos = { x = 1, y = 0 },
                     },
                     {
-                        name = "GoldenLeaf",
+                        name = "NakuAutumn",
                         text = {
                             {
                                 "Majority of the {C:attention}art",
@@ -6078,8 +6078,6 @@ return {
                             {
                                 'Also worked on:',
                                 '{C:attention,E:1}Medium',
-                                '{C:green,E:1}Tonsmith',
-                                '{C:hpot_pink,E:1}Fool\'s Gambit',
                             },
                             {
                                 "My Message:",
