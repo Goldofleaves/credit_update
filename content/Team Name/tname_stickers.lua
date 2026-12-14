@@ -86,7 +86,7 @@ SMODS.Sticker({
 		y = 1,
 	},
 	
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 		idea = { "Corobo" },
 	ppu_coder = { "Revo"},
 	ppu_team = { "Team Name" },
@@ -133,8 +133,8 @@ SMODS.Sticker({
 		y = 0,
 	},
 	
-	ppu_artist = { "GoldenLeaf" },
-		idea = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
+		idea = { "NakuAutumn" },
 	ppu_coder = { "Revo"},
 	ppu_team = { "Team Name" },
 	should_apply = function(self, card, center, area, bypass_roll)
@@ -171,8 +171,8 @@ SMODS.Sticker({
 		y = 0,
 	},
 	
-	ppu_artist = { "GoldenLeaf" },
-		idea = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
+		idea = { "NakuAutumn" },
 	ppu_coder = { "Revo"},
 	ppu_team = { "Team Name" },
 	should_apply = function(self, card, center, area, bypass_roll)
@@ -218,8 +218,8 @@ SMODS.Sticker({
 		y = 0,
 	},
 	
-	ppu_artist = { "GoldenLeaf" },
-		idea = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
+		idea = { "NakuAutumn" },
 	ppu_coder = { "Revo"},
 	ppu_team = { "Team Name" },
 	should_apply = function(self, card, center, area, bypass_roll)
@@ -296,7 +296,7 @@ SMODS.Sticker({
 		y = 1,
 	},
 	
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 		idea = { "Corobo" },
 	ppu_coder = { "Revo"},
 	ppu_team = { "Team Name" },
@@ -327,7 +327,7 @@ SMODS.Sticker({
 		y = 1,
 	},
 	
-	ppu_artist = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
 		idea = { "Revo" },
 	ppu_coder = { "Revo"},
 	ppu_team = { "Team Name" },
@@ -377,8 +377,8 @@ SMODS.Sticker({
 		y = 1,
 	},
 	
-	ppu_artist = { "GoldenLeaf" },
-		idea = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
+		idea = { "NakuAutumn" },
 	ppu_coder = { "Revo"},
 	ppu_team = { "Team Name" },
 	should_apply = function(self, card, center, area, bypass_roll)
@@ -424,8 +424,8 @@ SMODS.Sticker({
 		y = 0,
 	},
 	
-	ppu_artist = { "GoldenLeaf" },
-		idea = { "GoldenLeaf" },
+	ppu_artist = { "NakuAutumn" },
+		idea = { "NakuAutumn" },
 	ppu_coder = { "Revo"},
 	ppu_team = { "Team Name" },
 	should_apply = function(self, card, center, area, bypass_roll)
