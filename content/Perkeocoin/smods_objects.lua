@@ -1539,7 +1539,7 @@ SMODS.Booster {
     weight = 0.4,
     kind = 'hpot_czech',
     group_key = 'k_hpot_czech_pack',
-    ppu_artist = {'GoldenLeaf'},
+    ppu_artist = {'NakuAutumn'},
     ppu_coder = {'Revo'},
     ppu_team = {"Team Name"},
     create_card = function(self, card)
